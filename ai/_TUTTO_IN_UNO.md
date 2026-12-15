@@ -2,7 +2,7 @@
 
 Tutti i file di `ai/` uniti in uno: regole, corso ufficiale e refusi, piano di studio, appunti degli otto moduli, test d'ingresso, simulazioni e sintassi dei file. Generato da `strumenti/genera.mjs` (contenuti aggiornati al 30 settembre 2026): non modificarlo a mano, modifica i singoli file e rigenera. Prima di allegarlo compila la scheda «Chi studia» (file `ai/studente.md`), se vuoi un aiuto su misura.
 
-> Avvertenze: ricerche e testi si basano su fonti pubbliche del corso di laurea e di UniTo e sul materiale del corso «OFA Matematica»; ogni risultato matematico è stato ricalcolato in modo indipendente con il calcolo simbolico. Sono accurati e con fonti, ma possono contenere errori o dati superati; io, DonFlammer, che pubblico questa guida, non mi assumo alcuna responsabilità. Per regole, date e iscrizioni fanno fede solo le fonti ufficiali (pagina dei requisiti del corso di laurea, Esse3, piattaforma OFA). Testo completo: AVVERTENZE.md nella radice del repository. Licenza CC BY-NC-SA 4.0.
+> Avvertenze: ricerche e testi si basano su fonti pubbliche del corso di laurea e di UniTo e sul materiale del corso «OFA Matematica»; ogni risultato matematico è stato ricalcolato in modo indipendente con il calcolo simbolico. Sono accurati e con fonti, ma possono contenere errori o dati superati; io, giftednko, che pubblico questa guida, non mi assumo alcuna responsabilità. Per regole, date e iscrizioni fanno fede solo le fonti ufficiali (pagina dei requisiti del corso di laurea, Esse3, piattaforma OFA). Testo completo: AVVERTENZE.md nella radice del repository. Licenza CC BY-NC-SA 4.0.
 
 
 ---
@@ -14,7 +14,7 @@ Tutti i file di `ai/` uniti in uno: regole, corso ufficiale e refusi, piano di s
 
 Questa cartella raccoglie in Markdown tutto ciò che serve a un'AI per aiutare a recuperare l'**OFA di matematica** del corso di laurea in Informatica dell'Università di Torino **senza rifare le ricerche da zero**: le regole ufficiali con le fonti, le date, com'è fatta la prova, com'è organizzato il corso della piattaforma OFA (con i refusi del materiale già verificati), gli appunti completi degli otto moduli, un test d'ingresso, otto simulazioni della prova e un piano di studio. Le pagine del sito sono generate da questi stessi file, quindi il contenuto è identico.
 
-> **⚠️ Avvertenze.** Ricerche e testi si basano su fonti pubbliche del corso di laurea e di UniTo e sul materiale del corso «OFA Matematica», consultato sulla piattaforma con l'accesso di uno studente. Ogni risultato matematico è stato ricalcolato una seconda volta, in modo indipendente, con il calcolo simbolico. Sono accurati e con fonti, ma possono contenere errori o dati superati. **Io, DonFlammer, che pubblico questa guida, non mi assumo alcuna responsabilità**; chi li usa lo fa a proprio rischio e deve verificare le informazioni importanti (regole, date, iscrizioni) sulle fonti ufficiali. Testo completo: [../AVVERTENZE.md](../AVVERTENZE.md).
+> **⚠️ Avvertenze.** Ricerche e testi si basano su fonti pubbliche del corso di laurea e di UniTo e sul materiale del corso «OFA Matematica», consultato sulla piattaforma con l'accesso di uno studente. Ogni risultato matematico è stato ricalcolato una seconda volta, in modo indipendente, con il calcolo simbolico. Sono accurati e con fonti, ma possono contenere errori o dati superati. **Io, giftednko, che pubblico questa guida, non mi assumo alcuna responsabilità**; chi li usa lo fa a proprio rischio e deve verificare le informazioni importanti (regole, date, iscrizioni) sulle fonti ufficiali. Testo completo: [../AVVERTENZE.md](../AVVERTENZE.md).
 
 ## Uso rapido
 
@@ -49,9 +49,9 @@ La mia richiesta: <scrivi qui la domanda>
 | `_ESSENZIALE.md` | istruzioni, scheda studente, regole, corso ufficiale e piano uniti in un file (generato da `strumenti/genera.mjs`) |
 | `_TUTTO_IN_UNO.md` | tutti i file precedenti uniti (generato da `strumenti/genera.mjs`) |
 
-Il sito con gli stessi contenuti, quiz interattivi, simulazioni a tempo e piano di studio calcolato sulle tue date: https://donflammer.github.io/unito-ofa-matematica/
-Appunti del primo anno di Informatica UniTo, con il loro contesto per le AI: [DonFlammer/unito-informatica](https://github.com/DonFlammer/unito-informatica).
-Sono DonFlammer · Telegram @rapsodico (https://t.me/rapsodico), senza impegno di risposta. Licenza CC BY-NC-SA 4.0.
+Il sito con gli stessi contenuti, quiz interattivi, simulazioni a tempo e piano di studio calcolato sulle tue date: https://giftednko.github.io/unito-ofa-matematica/
+Appunti del primo anno di Informatica UniTo, con il loro contesto per le AI: [giftednko/unito-informatica](https://github.com/giftednko/unito-informatica).
+Sono giftednko · Telegram @rapsodico (https://t.me/rapsodico), senza impegno di risposta. Licenza CC BY-NC-SA 4.0.
 
 Ultimo aggiornamento: 30/09/2026 (prima versione completa: regole verificate il 29/09/2026, appunti degli otto moduli, test d'ingresso, simulazioni, piano di studio, corso ufficiale e refusi verificati).
 
@@ -93,7 +93,7 @@ La sintassi è descritta in `FORMATO.md`. In breve:
 - `::: esercizio base|medio|test titolo` … `::: soluzione` … `:::`: esercizio con la sua soluzione.
 - Blocchi `quiz`, `quiz diagnostico` e `simulazione`: `D:` è la domanda, `+` un'opzione giusta, `-` una sbagliata, `N:` una risposta numerica (con l'eventuale tolleranza `±`), `=` la spiegazione, `a)` e `b)` le parti di una domanda da 1 punto ciascuna.
 - Blocchi `grafico` e `retta`: descrivono le figure del sito (funzioni disegnate, punti, intervalli sulla retta dei numeri); si leggono anche come testo.
-- I link `sito:pagina.html` puntano al sito: https://donflammer.github.io/unito-ofa-matematica/pagina.html.
+- I link `sito:pagina.html` puntano al sito: https://giftednko.github.io/unito-ofa-matematica/pagina.html.
 
 ## Se devi scrivere o correggere contenuti
 
@@ -157,7 +157,7 @@ Fonti: regolamento didattico del corso di laurea (coorte 2026), articolo 2, comm
 > 1. **Controlla il libretto** su [MyUnito](https://my.unito.it): se c'è «INT1475 OFA - MATEMATICA», l'OFA ce l'hai.
 > 2. **Entra su [www.ofa.unito.it](https://www.ofa.unito.it)** con le credenziali SCU di UniTo (le stesse di MyUnito). Serve essere già iscritti e avere lo stato di studente attivo.
 > 3. **Iscriviti al corso «OFA Matematica»**: dal menu Corsi → Attività OFA, oppure [direttamente qui](https://www.ofa.unito.it/course/view.php?id=20). L'iscrizione non chiede chiavi.
-> 4. **Studia tutto il materiale** degli 8 moduli: le domande dell'esame sono preparate su tutto quello che c'è sulla piattaforma. Gli appunti di questo sito seguono gli stessi moduli; com'è organizzato il corso, e quali refusi sono stati trovati nel suo materiale, lo trovi nella pagina [Il corso ufficiale](https://donflammer.github.io/unito-ofa-matematica/corso.html).
+> 4. **Studia tutto il materiale** degli 8 moduli: le domande dell'esame sono preparate su tutto quello che c'è sulla piattaforma. Gli appunti di questo sito seguono gli stessi moduli; com'è organizzato il corso, e quali refusi sono stati trovati nel suo materiale, lo trovi nella pagina [Il corso ufficiale](https://giftednko.github.io/unito-ofa-matematica/corso.html).
 > 5. **Prenota un turno d'esame** su MyUnito, sezione Esami, appena aprono le iscrizioni: uno solo per sessione, posti a numero chiuso.
 > 6. **Presentati puntuale** in Laboratorio Turing con un documento d'identità.
 
@@ -182,7 +182,7 @@ Dalle istruzioni ufficiali del corso di laurea (aggiornamento di gennaio 2026):
 | Programma | tutto il materiale del corso «OFA Matematica» sulla piattaforma |
 
 > [!TEST] Cosa significa per come studiare
-> Con 45 minuti per 5 domande hai circa 9 minuti a domanda, senza calcolatrice. Le domande sono esercizi veri (una disequazione, un sistema, un logaritmo, un'equazione trigonometrica…), non definizioni a memoria. Allenati a fare i conti a mano e a tempo: le [simulazioni](https://donflammer.github.io/unito-ofa-matematica/simulazioni.html) hanno lo stesso formato.
+> Con 45 minuti per 5 domande hai circa 9 minuti a domanda, senza calcolatrice. Le domande sono esercizi veri (una disequazione, un sistema, un logaritmo, un'equazione trigonometrica…), non definizioni a memoria. Allenati a fare i conti a mano e a tempo: le [simulazioni](https://giftednko.github.io/unito-ofa-matematica/simulazioni.html) hanno lo stesso formato.
 
 ## Date e iscrizioni
 
@@ -300,7 +300,7 @@ Il libro scrive le formule come immagini: se una formula non si legge bene, ingr
 
 ### Modulo 1 · Linguaggio, insiemi, logica e numeri
 
-[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=1) · appunti: [modulo 1](https://donflammer.github.io/unito-ofa-matematica/moduli/01-linguaggio-numeri.html)
+[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=1) · appunti: [modulo 1](https://giftednko.github.io/unito-ofa-matematica/moduli/01-linguaggio-numeri.html)
 
 - **1.1 Elementi di teoria degli insiemi e logica**: libro; Esplora «Gli insiemi»; Applicazioni «Un rompicapo tra logica e vita quotidiana» (PDF); esercizi e soluzioni «Ulteriori esercizi di logica»; Test 1.1.
 - **1.2 Numeri**: libro; Esplora «Operazioni tra numeri»; Applicazioni «Dal linguaggio quotidiano alla simbologia matematica»; esercizi e soluzioni «Ulteriori esercizi sui numeri»; Test 1.2.
@@ -308,14 +308,14 @@ Il libro scrive le formule come immagini: se una formula non si legge bene, ingr
 
 ### Modulo 2 · Polinomi e scomposizione
 
-[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=2) · appunti: [modulo 2](https://donflammer.github.io/unito-ofa-matematica/moduli/02-polinomi.html)
+[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=2) · appunti: [modulo 2](https://giftednko.github.io/unito-ofa-matematica/moduli/02-polinomi.html)
 
 - **2.1 Polinomi e fattorizzazione**: libro; Esplora «Polinomi e loro fattorizzazione»; Applicazioni «La fattorizzazione di polinomi in matematica e non solo»; esercizi e soluzioni «Ulteriori esercizi sui polinomi»; Test 2.1.
 - Test modulo 2.
 
 ### Modulo 3 · Equazioni e disequazioni di 1° e 2° grado, sistemi
 
-[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=3) · appunti: [modulo 3](https://donflammer.github.io/unito-ofa-matematica/moduli/03-equazioni-disequazioni.html)
+[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=3) · appunti: [modulo 3](https://giftednko.github.io/unito-ofa-matematica/moduli/03-equazioni-disequazioni.html)
 
 - **3.1 Equazioni e disequazioni algebriche di 1° grado con una incognita**: libro; Esplora «Le equazioni di 1° grado con una incognita»; Applicazioni «Un'equazione di 1° grado per esprimere l'età di tre fratelli»; esercizi e soluzioni; Test 3.1.
 - **3.2 Equazioni e disequazioni algebriche di 2° grado con una incognita**: libro; Esplora «Le equazioni di 2° grado con una incognita»; esercizi e soluzioni «Applicazione di equazioni di 2° grado alla risoluzione di problemi»; Test 3.2.
@@ -324,7 +324,7 @@ Il libro scrive le formule come immagini: se una formula non si legge bene, ingr
 
 ### Modulo 4 · Fratte, irrazionali e con valore assoluto
 
-[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=4) · appunti: [modulo 4](https://donflammer.github.io/unito-ofa-matematica/moduli/04-fratte-irrazionali-modulo.html)
+[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=4) · appunti: [modulo 4](https://giftednko.github.io/unito-ofa-matematica/moduli/04-fratte-irrazionali-modulo.html)
 
 - **4.1 Equazioni e disequazioni algebriche fratte**: libro; Esplora; Applicazione «Le equazioni fratte e la realtà: un binomio possibile?»; esercizi e soluzioni; Test 4.1.
 - **4.2 Equazioni e disequazioni irrazionali**: libro; Esplora «Le disequazioni irrazionali»; esercizi e soluzioni; Test 4.2.
@@ -333,7 +333,7 @@ Il libro scrive le formule come immagini: se una formula non si legge bene, ingr
 
 ### Modulo 5 · Geometria analitica: retta e coniche
 
-[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=5) · appunti: [modulo 5](https://donflammer.github.io/unito-ofa-matematica/moduli/05-geometria-analitica.html)
+[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=5) · appunti: [modulo 5](https://giftednko.github.io/unito-ofa-matematica/moduli/05-geometria-analitica.html)
 
 - **Introduzione: il piano cartesiano** (una pagina).
 - **5.1 La retta nel piano cartesiano**: libro; Esplora; Applicazioni «Quale parcheggio è più conveniente?»; esercizi e soluzioni «Ulteriori esercizi su piano cartesiano e retta»; Test 5.1.
@@ -342,7 +342,7 @@ Il libro scrive le formule come immagini: se una formula non si legge bene, ingr
 
 ### Modulo 6 · Funzioni reali di variabile reale
 
-[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=6) · appunti: [modulo 6](https://donflammer.github.io/unito-ofa-matematica/moduli/06-funzioni.html)
+[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=6) · appunti: [modulo 6](https://giftednko.github.io/unito-ofa-matematica/moduli/06-funzioni.html)
 
 - **Nota introduttiva** (PDF).
 - **6.1 Definizione di funzione e principali caratteristiche**: libro; Esplora «Grafici di funzione»; Applicazioni «Legame tra grafici ed equazioni»; esercizi e soluzioni; Test 6.1.
@@ -351,7 +351,7 @@ Il libro scrive le formule come immagini: se una formula non si legge bene, ingr
 
 ### Modulo 7 · Esponenziali e logaritmi
 
-[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=7) · appunti: [modulo 7](https://donflammer.github.io/unito-ofa-matematica/moduli/07-esponenziali-logaritmi.html)
+[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=7) · appunti: [modulo 7](https://giftednko.github.io/unito-ofa-matematica/moduli/07-esponenziali-logaritmi.html)
 
 - **7.1 Esponenziali e logaritmi**: libro; Nota «La base $e$, la base $10$»; Esplora «La funzione esponenziale» e «La funzione logaritmica»; Applicazioni «Esponenziali per modellizzare la realtà»; esercizi e soluzioni «Ulteriori esercizi sui logaritmi»; Test 7.1.
 - **7.2 Equazioni e disequazioni esponenziali e logaritmiche**: libro; Applicazioni «Il pH di una soluzione chimica»; esercizi e soluzioni; Test 7.2.
@@ -359,7 +359,7 @@ Il libro scrive le formule come immagini: se una formula non si legge bene, ingr
 
 ### Modulo 8 · Trigonometria
 
-[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=8) · appunti: [modulo 8](https://donflammer.github.io/unito-ofa-matematica/moduli/08-trigonometria.html)
+[Sezione del modulo sul portale](https://www.ofa.unito.it/course/view.php?id=20&section=8) · appunti: [modulo 8](https://giftednko.github.io/unito-ofa-matematica/moduli/08-trigonometria.html)
 
 - **Introduzione: circonferenza goniometrica e angoli** (una pagina).
 - **8.1 Funzioni trigonometriche**: libro; Esplora «La funzione trigonometrica seno» e «La funzione trigonometrica coseno»; Applicazioni «Legami con la fisica»; esercizi e soluzioni; Test 8.1.
@@ -429,7 +429,7 @@ breve: "Un piano settimana per settimana fino al giorno del test, con il metodo 
 
 ## Da dove partire
 
-1. Fai il [test d'ingresso](https://donflammer.github.io/unito-ofa-matematica/test-ingresso.html): 24 domande, circa 30 minuti, senza calcolatrice. Alla fine vedi il risultato modulo per modulo e il piano qui sopra dà più tempo ai moduli dove sei andato peggio.
+1. Fai il [test d'ingresso](https://giftednko.github.io/unito-ofa-matematica/test-ingresso.html): 24 domande, circa 30 minuti, senza calcolatrice. Alla fine vedi il risultato modulo per modulo e il piano qui sopra dà più tempo ai moduli dove sei andato peggio.
 2. Scegli l'appello a cui puntare. Il corso di laurea consiglia i **turni d'autunno** (nel 2025/26 erano il 24 e il 28 novembre): prima recuperi le basi, più spedito vai avanti con gli studi.
 3. Decidi quante ore a settimana puoi dedicare, oltre alle lezioni. Se parti da lacune serie servono in tutto circa 75 ore: una sessantina per gli otto moduli, il resto per le simulazioni e il ripasso. Vuol dire circa 10 ore a settimana per 8 settimane, oppure 6 ore a settimana per 13 settimane. Se nel test d'ingresso alcuni moduli vanno bene, il piano toglie tempo a quelli.
 4. Segui i moduli **in ordine**: ogni modulo usa quelli prima (le fratte usano la scomposizione, le disequazioni logaritmiche usano quelle di secondo grado, e così via).
@@ -442,7 +442,7 @@ breve: "Un piano settimana per settimana fino al giorno del test, con il metodo 
 > 3. **Esercizi**: prima quelli degli appunti, dal livello base al livello test, poi i PDF «Esercizi» del portale, controllando con i PDF «Soluzioni».
 > 4. **Test online del portale**: il «Test» di ogni unità e il «Test modulo». Rifallo finché non esce senza errori.
 > 5. **Quiz e checklist** in fondo agli appunti. Se una voce della checklist non ti torna, rileggi quella sezione.
-> 6. **Ripasso a intervalli**: ogni due moduli, 20 minuti sul [formulario](https://donflammer.github.io/unito-ofa-matematica/formulario.html) dei moduli precedenti.
+> 6. **Ripasso a intervalli**: ogni due moduli, 20 minuti sul [formulario](https://giftednko.github.io/unito-ofa-matematica/formulario.html) dei moduli precedenti.
 
 > [!TRAPPOLA] Leggere non basta
 > Rileggere gli appunti dà l'impressione di aver capito, ma al test serve saper fare i conti da solo, a mano e con il tempo che corre. Per ogni ora di lettura, almeno un'ora di esercizi.
@@ -487,7 +487,7 @@ Al test i numeri sono scelti per fare i conti a mano, ma bisogna essere svelti. 
 
 - Rileggi la sezione degli appunti e rifai gli esempi svolti prima degli esercizi.
 - Chiedi ai tutor del primo anno ([tutorato.informatica@unito.it](mailto:tutorato.informatica@unito.it)) o nel gruppo Telegram del primo anno: spesso qualcuno sta preparando lo stesso turno.
-- Per dubbi sulle regole dell'OFA: [commofa@educ.di.unito.it](mailto:commofa@educ.di.unito.it). Tutti i contatti sono nella pagina [Informazioni](https://donflammer.github.io/unito-ofa-matematica/info.html#aiuto-e-contatti).
+- Per dubbi sulle regole dell'OFA: [commofa@educ.di.unito.it](mailto:commofa@educ.di.unito.it). Tutti i contatti sono nella pagina [Informazioni](https://giftednko.github.io/unito-ofa-matematica/info.html#aiuto-e-contatti).
 
 ---
 
@@ -8751,7 +8751,7 @@ unita:                     # unità del corso ufficiale coperte
 
 ## Link tra le pagine
 
-`[testo](https://donflammer.github.io/unito-ofa-matematica/info.html)` punta a una pagina del sito (qui a <https://donflammer.github.io/unito-ofa-matematica/info.html>): funziona sia nelle pagine generate sia nel file unico per le AI. Tra un modulo e l'altro basta il nome del file: `[modulo 3](https://donflammer.github.io/unito-ofa-matematica/moduli/03-equazioni-disequazioni.html)`.
+`[testo](https://giftednko.github.io/unito-ofa-matematica/info.html)` punta a una pagina del sito (qui a <https://giftednko.github.io/unito-ofa-matematica/info.html>): funziona sia nelle pagine generate sia nel file unico per le AI. Tra un modulo e l'altro basta il nome del file: `[modulo 3](https://giftednko.github.io/unito-ofa-matematica/moduli/03-equazioni-disequazioni.html)`.
 
 ## Titoli
 

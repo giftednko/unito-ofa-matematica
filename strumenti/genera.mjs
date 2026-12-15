@@ -35,13 +35,13 @@ const leggi = p => readFileSync(join(R, p), 'utf8');
 const esiste = p => existsSync(join(R, p));
 const scrivi = (p, s) => { mkdirSync(dirname(join(R, p)), { recursive: true }); writeFileSync(join(R, p), s); };
 
-const REPO = 'https://github.com/DonFlammer/unito-ofa-matematica';
-const APPUNTI_PRIMO_ANNO = 'https://donflammer.github.io/unito-informatica/';
+const REPO = 'https://github.com/giftednko/unito-ofa-matematica';
+const APPUNTI_PRIMO_ANNO = 'https://giftednko.github.io/unito-informatica/';
 const PORTALE = 'https://www.ofa.unito.it/course/view.php?id=20';
 const REQUISITI = 'https://laurea.informatica.unito.it/do/home.pl/View?doc=Requisiti_di_ammissione.html';
 const ESSE3 = 'https://esse3.unito.it/ListaAppelliOfferta.do';
 const AGGIORNATO = '30 settembre 2026';
-const SITO_EN = 'https://donflammer.github.io/unito-ofa-maths/';
+const SITO_EN = 'https://giftednko.github.io/unito-ofa-maths/';
 
 // la stessa pagina nella versione inglese: dal 05/10/2026 la versione inglese non c'è più e le pagine non hanno il link «English»
 const PAGINA_EN = { 'index.html': 'index.html', 'info.html': 'rules.html', 'piano.html': 'plan.html', 'simulazioni.html': 'mock-tests.html', 'test-ingresso.html': 'entry-test.html', 'formulario.html': 'formulas.html', 'corso.html': 'course.html', '404.html': 'index.html' };
@@ -112,7 +112,7 @@ function piede(r) {
 <div>
 <h4>OFA di matematica</h4>
 <p>Guida non ufficiale al recupero dell'OFA di matematica per il corso di laurea in Informatica dell'Università di Torino, a.a. 2026/27. Aggiornata al ${AGGIORNATO}.</p>
-<p>Guida non ufficiale, sul programma del corso OFA e sulle pagine ufficiali di UniTo; la pubblico io, DonFlammer. Può contenere errori: per regole, date e iscrizioni valgono solo le fonti ufficiali. ${est(`${REPO}/blob/main/AVVERTENZE.md`, 'Avvertenze')}</p>
+<p>Guida non ufficiale, sul programma del corso OFA e sulle pagine ufficiali di UniTo; la pubblico io, giftednko. Può contenere errori: per regole, date e iscrizioni valgono solo le fonti ufficiali. ${est(`${REPO}/blob/main/AVVERTENZE.md`, 'Avvertenze')}</p>
 </div>
 <div>
 <h4>La guida</h4>
@@ -140,7 +140,7 @@ function piede(r) {
 </ul>
 </div>
 </div>
-<div class="piede-fondo"><span>Licenza CC BY-NC-SA 4.0 · DonFlammer · non è un sito dell'Università di Torino</span><button type="button" class="interruttore" id="interruttore-moto" aria-pressed="false"><span class="pista" aria-hidden="true"></span>Animazioni ridotte</button></div>
+<div class="piede-fondo"><span>Licenza CC BY-NC-SA 4.0 · giftednko · non è un sito dell'Università di Torino</span><button type="button" class="interruttore" id="interruttore-moto" aria-pressed="false"><span class="pista" aria-hidden="true"></span>Animazioni ridotte</button></div>
 </div></footer>`;
 }
 
@@ -426,11 +426,11 @@ ${righe}
 /* ---------- file unico per le AI ---------- */
 
 {
-  const avvertenza = "> Avvertenze: ricerche e testi si basano su fonti pubbliche del corso di laurea e di UniTo e sul materiale del corso «OFA Matematica»; ogni risultato matematico è stato ricalcolato in modo indipendente con il calcolo simbolico. Sono accurati e con fonti, ma possono contenere errori o dati superati; io, DonFlammer, che pubblico questa guida, non mi assumo alcuna responsabilità. Per regole, date e iscrizioni fanno fede solo le fonti ufficiali (pagina dei requisiti del corso di laurea, Esse3, piattaforma OFA). Testo completo: AVVERTENZE.md nella radice del repository. Licenza CC BY-NC-SA 4.0.";
+  const avvertenza = "> Avvertenze: ricerche e testi si basano su fonti pubbliche del corso di laurea e di UniTo e sul materiale del corso «OFA Matematica»; ogni risultato matematico è stato ricalcolato in modo indipendente con il calcolo simbolico. Sono accurati e con fonti, ma possono contenere errori o dati superati; io, giftednko, che pubblico questa guida, non mi assumo alcuna responsabilità. Per regole, date e iscrizioni fanno fede solo le fonti ufficiali (pagina dei requisiti del corso di laurea, Esse3, piattaforma OFA). Testo completo: AVVERTENZE.md nella radice del repository. Licenza CC BY-NC-SA 4.0.";
   const unisci = (nome, titolo, descrizione, parti) => {
     const testa = `# ${titolo}\n\n${descrizione} Generato da \`strumenti/genera.mjs\` (contenuti aggiornati al ${AGGIORNATO}): non modificarlo a mano, modifica i singoli file e rigenera. Prima di allegarlo compila la scheda «Chi studia» (file \`ai/studente.md\`), se vuoi un aiuto su misura.\n\n${avvertenza}\n`;
     const corpo = parti.filter(esiste).map(p => `\n\n---\n\n<!-- FILE: ${p} -->\n> File: \`${p}\`\n\n${leggi(p).trim()}`).join('');
-    scrivi(`ai/${nome}`, (testa + corpo + '\n').replace(/\]\(sito:/g, '](https://donflammer.github.io/unito-ofa-matematica/'));
+    scrivi(`ai/${nome}`, (testa + corpo + '\n').replace(/\]\(sito:/g, '](https://giftednko.github.io/unito-ofa-matematica/'));
   };
   const base = ['ai/README.md', 'ai/istruzioni-per-ai.md', 'ai/studente.md', 'ai/regole-ofa.md', 'ai/corso-ufficiale.md', 'ai/piano-di-studio.md'];
   unisci('_TUTTO_IN_UNO.md', 'OFA di matematica, Informatica UniTo 2026/27 — contesto completo',

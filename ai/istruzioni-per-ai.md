@@ -31,7 +31,7 @@ La sintassi è descritta in `FORMATO.md`. In breve:
 - `::: esercizio base|medio|test titolo` … `::: soluzione` … `:::`: esercizio con la sua soluzione.
 - Blocchi `quiz`, `quiz diagnostico` e `simulazione`: `D:` è la domanda, `+` un'opzione giusta, `-` una sbagliata, `N:` una risposta numerica (con l'eventuale tolleranza `±`), `=` la spiegazione, `a)` e `b)` le parti di una domanda da 1 punto ciascuna.
 - Blocchi `grafico` e `retta`: descrivono le figure del sito (funzioni disegnate, punti, intervalli sulla retta dei numeri); si leggono anche come testo.
-- I link `sito:pagina.html` puntano al sito: https://donflammer.github.io/unito-ofa-matematica/pagina.html.
+- I link `sito:pagina.html` puntano al sito: https://giftednko.github.io/unito-ofa-matematica/pagina.html.
 
 ## Se devi scrivere o correggere contenuti
 
