@@ -1,6 +1,6 @@
 # OFA di matematica — Informatica UniTo 2026/27
 
-**Sito: https://donflammer.github.io/unito-ofa-matematica/**
+**Sito: https://giftednko.github.io/unito-ofa-matematica/**
 
 Guida non ufficiale per recuperare l'**OFA di matematica** (obbligo formativo aggiuntivo) del corso di laurea in Informatica dell'Università di Torino: chi al TOLC-S ha preso meno di 5/20 in Matematica di base deve seguire il corso «OFA Matematica» su www.ofa.unito.it e superarne l'esame entro il primo anno.
 
@@ -31,4 +31,4 @@ Testi: [CC BY-NC-SA 4.0](LICENSE). Caratteri Source Serif 4 e Geist: SIL Open Fo
 
 ## Altro
 
-Appunti del primo anno di Informatica UniTo: [DonFlammer/unito-informatica](https://github.com/DonFlammer/unito-informatica). Contatti: Telegram [@rapsodico](https://t.me/rapsodico).
+Appunti del primo anno di Informatica UniTo: [giftednko/unito-informatica](https://github.com/giftednko/unito-informatica). Contatti: Telegram [@rapsodico](https://t.me/rapsodico).

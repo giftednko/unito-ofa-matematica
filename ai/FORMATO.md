@@ -21,7 +21,7 @@ unita:                     # unità del corso ufficiale coperte
 
 ## Link tra le pagine
 
-`[testo](sito:info.html)` punta a una pagina del sito (qui a <https://donflammer.github.io/unito-ofa-matematica/info.html>): funziona sia nelle pagine generate sia nel file unico per le AI. Tra un modulo e l'altro basta il nome del file: `[modulo 3](sito:moduli/03-equazioni-disequazioni.html)`.
+`[testo](sito:info.html)` punta a una pagina del sito (qui a <https://giftednko.github.io/unito-ofa-matematica/info.html>): funziona sia nelle pagine generate sia nel file unico per le AI. Tra un modulo e l'altro basta il nome del file: `[modulo 3](sito:moduli/03-equazioni-disequazioni.html)`.
 
 ## Titoli
 
